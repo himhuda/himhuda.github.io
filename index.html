@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Al-Qur'an Digital — Tentang Aplikasi &amp; Kebijakan Privasi</title>
+  <style>
+    :root {
+      --primary: #1a69d2;
+      --primary-dark: #124ea3;
+      --bg: #f4f8ff;
+      --surface: #ffffff;
+      --text: #10243e;
+      --muted: #526784;
+      --border: #dce7f7;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 24px 16px 56px;
+    }
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+    }
+    .hero {
+      background: linear-gradient(135deg, #124ea3 0%, #1a69d2 60%, #2a85e8 100%);
+      color: #ffffff;
+      border-radius: 20px;
+      padding: 32px 28px;
+      margin-bottom: 24px;
+      box-shadow: 0 10px 28px rgba(18, 78, 163, 0.18);
+    }
+    .hero h1 {
+      font-size: 1.75rem;
+      font-weight: 800;
+      margin-bottom: 6px;
+    }
+    .hero p {
+      font-size: 0.95rem;
+      opacity: 0.92;
+    }
+    .badge {
+      display: inline-block;
+      margin-top: 14px;
+      background: rgba(255, 255, 255, 0.18);
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 600;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 24px 24px;
+      margin-bottom: 18px;
+      box-shadow: 0 4px 14px rgba(16, 36, 62, 0.04);
+    }
+    h2 {
+      font-size: 1.25rem;
+      color: var(--primary);
+      margin-bottom: 12px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--border);
+    }
+    h3 {
+      font-size: 1rem;
+      color: var(--text);
+      margin: 16px 0 8px;
+    }
+    p {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin-bottom: 10px;
+    }
+    ul {
+      padding-left: 20px;
+      margin: 8px 0 12px;
+    }
+    li {
+      color: var(--muted);
+      font-size: 0.94rem;
+      margin-bottom: 8px;
+    }
+    li strong {
+      color: var(--text);
+    }
+    a {
+      color: var(--primary);
+      text-decoration: none;
+      font-weight: 600;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+      margin-top: 28px;
+    }
+    @media (max-width: 600px) {
+      .hero { padding: 24px 20px; }
+      .hero h1 { font-size: 1.45rem; }
+      .card { padding: 18px 16px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="hero">
+      <h1>Al-Qur'an Digital</h1>
+      <p>Tentang Aplikasi, Kebijakan Privasi &amp; Kredit Lisensi Sumber Luar</p>
+      <span class="badge">Terakhir diperbarui: 25 Desember 2026</span>
+    </header>
+
+    <section class="card" id="tentang">
+      <h2>1. Tentang Aplikasi</h2>
+      <p>
+        <strong>Al-Qur'an Digital</strong> adalah aplikasi pendamping ibadah harian Muslim yang dirancang ringan,
+        modern, dan dapat digunakan secara offline maupun online.
+      </p>
+      <h3>Fitur Utama</h3>
+      <ul>
+        <li><strong>Al-Qur'an 114 Surah Lengkap:</strong> Teks Arab, terjemahan Bahasa Indonesia, pencarian ayat &amp; tafsir dengan penanda stabilo, bookmark berfolder, dan penanda terakhir dibaca.</li>
+        <li><strong>Tafsir Ibnu Katsir (Halaman Tersendiri):</strong> Penjelasan tafsir ayat dimuat secara <em>on-demand</em> pada halaman terpisah agar navigasi tetap ringan.</li>
+        <li><strong>Terjemahan Perkata &amp; Analisis Bahasa:</strong> Penjelasan kata, akar kata, perubahan bentuk (sharaf), nahwu ayat, serta daftar ayat lain yang memiliki akar kata sama.</li>
+        <li><strong>Hafalan Al-Qur'an:</strong> Pelacak target hafalan dengan urutan <em>drag-and-drop</em>, statistik capaian (Surah Selesai dihitung hanya jika seluruh ayat surah telah dihafal), pengingat harian, dan fitur berbagi kartu pencapaian.</li>
+        <li><strong>Ibadah Harian:</strong> Checklist sholat wajib, sholat sunnah (Dhuha &amp; Tahajud), dzikir pagi/petang, dan baca Al-Qur'an dengan jadwal pengingat otomatis berbasis waktu sholat astronomis GPS.</li>
+        <li><strong>Kalender Hijriyah &amp; Agenda:</strong> Kalender Hijriyah dengan rekaman ibadah harian, agenda manual dengan pengingat, serta sinkronisasi ke Google Calendar perangkat.</li>
+        <li><strong>Arah Kiblat Presisi:</strong> Kompas 50 Hz dengan kompensasi kemiringan, koordinat GPS presisi, serta deteksi alamat (Kecamatan, Kabupaten/Kota, Provinsi, Negara).</li>
+        <li><strong>Cadangan Akun Google:</strong> Pencadangan dan pemulihan data hafalan, bookmark, ibadah, agenda, dan pengaturan ke akun Google pengguna.</li>
+      </ul>
+    </section>
+
+    <section class="card" id="privasi">
+      <h2>2. Kebijakan Privasi (Privacy Policy)</h2>
+      <p>
+        Privasi Anda sangat penting bagi kami. Kebijakan Privasi ini menjelaskan bagaimana aplikasi
+        <strong>Al-Qur'an Digital</strong> mengakses, menggunakan, dan melindungi informasi Anda.
+      </p>
+
+      <h3>A. Data yang Diakses dan Tujuannya</h3>
+      <ul>
+        <li>
+          <strong>Lokasi GPS (Fine &amp; Coarse Location):</strong>
+          Digunakan untuk menghitung sudut arah Kiblat menuju Ka'bah, menampilkan nama Kecamatan/Kabupaten/Provinsi/Negara,
+          serta menghitung jadwal waktu sholat lokal secara astronomis. Koordinat hanya disimpan secara lokal di perangkat Anda
+          (<code>SharedPreferences</code>) dan tidak dikirim ke server pengembang.
+        </li>
+        <li>
+          <strong>Akun Google &amp; Google Drive (Opsional):</strong>
+          Digunakan untuk login akun Google (menampilkan nama &amp; foto profil pada halaman beranda dan pengaturan) serta
+          mencadangkan/memulihkan data pribadi aplikasi (hafalan, bookmark, ibadah, agenda, pengaturan) ke ruang privat
+          <em>Google Drive AppData</em> milik Anda sendiri.
+        </li>
+        <li>
+          <strong>Kalender Perangkat (Opsional):</strong>
+          Digunakan untuk menyinkronkan agenda yang Anda buat di Kalender Hijriyah ke aplikasi Google Calendar pada perangkat Anda.
+        </li>
+        <li>
+          <strong>Firebase (Authentication, Cloud Firestore &amp; Cloud Messaging):</strong>
+          Memungkinkan sinkronisasi undangan agenda kalender secara <em>real-time</em> antar pengguna yang login dengan akun Google terverifikasi.
+          Data agenda undangan di Cloud Firestore dilindungi aturan keamanan berbasis email sehingga hanya dapat dibaca oleh pembuat agenda dan peserta yang diundang.
+        </li>
+        <li>
+          <strong>Notifikasi &amp; Alarm Tepat Waktu (<code>POST_NOTIFICATIONS</code>, <code>SCHEDULE_EXACT_ALARM</code>, <code>USE_EXACT_ALARM</code>):</strong>
+          Digunakan untuk menampilkan pengingat waktu sholat, dzikir pagi/petang, hafalan, dan agenda tepat waktu tanpa tertunda oleh <em>Doze Mode</em>.
+        </li>
+        <li>
+          <strong>Iklan (Google AdMob):</strong>
+          Aplikasi ini menggunakan Google Mobile Ads (AdMob) untuk menayangkan iklan Native dan Rewarded Video.
+          Google AdMob dapat mengumpulkan pengenal perangkat (seperti <em>Advertising ID</em>) dan data diagnostik sesuai dengan
+          <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Kebijakan Privasi Google</a>.
+        </li>
+      </ul>
+
+      <h3>B. Penyimpanan &amp; Penghapusan Data</h3>
+      <ul>
+        <li>Seluruh data ibadah, hafalan, bookmark, dan agenda disimpan secara lokal di perangkat Anda (SQLite).</li>
+        <li>Anda dapat menghapus data cadangan Google Drive kapan saja melalui menu <strong>Pengaturan &rarr; Hapus Cadangan</strong>, atau menghapus seluruh data lokal dengan menghapus instalasi aplikasi.</li>
+      </ul>
+
+      <h3>C. Kontak Pengembang</h3>
+      <p>
+        Jika Anda memiliki pertanyaan mengenai Kebijakan Privasi ini, silakan hubungi pengembang melalui alamat email resmi
+        yang tercantum pada halaman aplikasi di Google Play Store.
+      </p>
+    </section>
+
+    <section class="card" id="kredit">
+      <h2>3. Kredit &amp; Lisensi Sumber Luar (Credits &amp; Licenses)</h2>
+
+      <h3>Sumber Data Al-Qur'an &amp; Bahasa</h3>
+      <ul>
+        <li>
+          <strong>Teks Arab Al-Qur'an:</strong> Menggunakan naskah asli tanpa perubahan dari
+          <a href="https://tanzil.net" target="_blank" rel="noopener">Tanzil Project (Tanzil.net)</a>, berlisensi
+          <a href="https://creativecommons.org/licenses/by/3.0/" target="_blank" rel="noopener">Creative Commons Attribution 3.0 (CC BY 3.0)</a>.
+        </li>
+        <li>
+          <strong>Terjemahan Bahasa Indonesia:</strong> Menggunakan terjemahan resmi dari Kementerian Agama Republik Indonesia
+          (Lajnah Pentashihan Mushaf Al-Qur'an / Kemenag RI). (Diakses melalui Quran.com API).
+        </li>
+        <li>
+          <strong>Tafsir Ibnu Katsir Bahasa Indonesia:</strong> Menggunakan dataset publik Tafsir Ibnu Katsir Bahasa Indonesia.
+        </li>
+        <li>
+          <strong>Quranic Arabic Corpus (Morfologi, Akar Kata &amp; Nahwu):</strong> Data analisis bahasa bersumber dari
+          Quranic Arabic Corpus (University of Leeds), berlisensi GNU GPL v3.
+        </li>
+      </ul>
+
+      <h3>Peta &amp; Layanan Google</h3>
+      <ul>
+        <li>
+          <strong>OpenStreetMap Nominatim (Fallback Alamat GPS):</strong> Data alamat &amp; peta oleh &copy; OpenStreetMap contributors,
+          berlisensi ODbL (Open Database License).
+        </li>
+        <li>
+          <strong>Google Play Services (Auth), Firebase SDK (Auth, Firestore, Messaging) &amp; Google Mobile Ads (AdMob SDK):</strong>
+          Disediakan oleh Google LLC, tunduk pada Google APIs Terms of Service, Firebase Terms of Service, dan kebijakan Google Play.
+        </li>
+      </ul>
+
+      <h3>Aset &amp; Pustaka Sumber Terbuka (CC0 / Apache 2.0)</h3>
+      <ul>
+        <li>
+          <strong>Ikon UI &amp; Ilustrasi Aplikasi (Cc0Icons, Banner Sapaan, Kartu Pencapaian):</strong>
+          Berlisensi CC0 1.0 Universal (Public Domain) — karya vektor geometris orisinal.
+        </li>
+        <li>
+          <strong>Jetpack Compose, AndroidX Core, Lifecycle, Navigation 3, Material 3:</strong>
+          Berlisensi Apache License 2.0 (Google / Android Open Source Project).
+        </li>
+        <li>
+          <strong>Kotlin Standard Library, Kotlinx Coroutines, Kotlinx Serialization:</strong>
+          Berlisensi Apache License 2.0 (JetBrains).
+        </li>
+      </ul>
+    </section>
+
+    <footer>
+      &copy; 2026 Al-Qur'an Digital (com.himhuda.qurandigital.app)
+    </footer>
+  </div>
+</body>
+</html>

@@ -40,8 +40,10 @@
       margin-bottom: 6px;
     }
     .hero p {
-      font-size: 0.95rem;
-      opacity: 0.92;
+      font-size: 0.98rem;
+      color: rgba(255, 255, 255, 0.94);
+      font-weight: 500;
+      margin-bottom: 0;
     }
     .badge {
       display: inline-block;
@@ -116,7 +118,7 @@
     <header class="hero">
       <h1>Al-Qur'an Digital</h1>
       <p>Tentang Aplikasi, Kebijakan Privasi &amp; Kredit Lisensi Sumber Luar</p>
-      <span class="badge">Terakhir diperbarui: 25 Desember 2026</span>
+      <span class="badge">Terakhir diperbarui: 30 Desember 2026</span>
     </header>
 
     <section class="card" id="tentang">
@@ -127,12 +129,13 @@
       </p>
       <h3>Fitur Utama</h3>
       <ul>
-        <li><strong>Al-Qur'an 114 Surah Lengkap:</strong> Teks Arab, terjemahan Bahasa Indonesia, pencarian ayat &amp; tafsir dengan penanda stabilo, bookmark berfolder, dan penanda terakhir dibaca.</li>
-        <li><strong>Tafsir Ibnu Katsir (Halaman Tersendiri):</strong> Penjelasan tafsir ayat dimuat secara <em>on-demand</em> pada halaman terpisah agar navigasi tetap ringan.</li>
-        <li><strong>Terjemahan Perkata &amp; Analisis Bahasa:</strong> Penjelasan kata, akar kata, perubahan bentuk (sharaf), nahwu ayat, serta daftar ayat lain yang memiliki akar kata sama.</li>
-        <li><strong>Hafalan Al-Qur'an:</strong> Pelacak target hafalan dengan urutan <em>drag-and-drop</em>, statistik capaian (Surah Selesai dihitung hanya jika seluruh ayat surah telah dihafal), pengingat harian, dan fitur berbagi kartu pencapaian.</li>
-        <li><strong>Ibadah Harian:</strong> Checklist sholat wajib, sholat sunnah (Dhuha &amp; Tahajud), dzikir pagi/petang, dan baca Al-Qur'an dengan jadwal pengingat otomatis berbasis waktu sholat astronomis GPS.</li>
-        <li><strong>Kalender Hijriyah &amp; Agenda:</strong> Kalender Hijriyah dengan rekaman ibadah harian, agenda manual dengan pengingat, serta sinkronisasi ke Google Calendar perangkat.</li>
+        <li><strong>Al-Qur'an 114 Surah Lengkap &amp; Tajwid Warna:</strong> Teks Arab Utsmani (4 pilihan font mushaf), pewarnaan tajwid otomatis beserta panduan hukum &amp; cara membacanya, terjemahan Bahasa Indonesia, pencarian ayat &amp; tafsir berstabilo, bookmark berfolder, kartu bagikan ayat, serta penanda terakhir dibaca.</li>
+        <li><strong>Tafsir Ibnu Katsir (Halaman Tersendiri):</strong> Penjelasan tafsir ayat dimuat secara <em>on-demand</em> pada halaman terpisah dengan pemformatan paragraf rapi serta kutipan teks Arab &amp; terjemahan otomatis untuk ayat lain yang dirujuk.</li>
+        <li><strong>Terjemahan Perkata, Sharaf &amp; Nahwu Interaktif:</strong> Penjelasan kata, akar kata, perubahan bentuk (sharaf) beserta pola Tashrif Ushuli (Wazan), kedudukan &amp; tanda I'rab, deteksi kaidah Nahwu otomatis untuk seluruh ayat, daftar ayat seakar berstabilo, serta <strong>Glosarium Istilah Nahwu &amp; Sharaf</strong> interaktif (ketuk istilah untuk arti harfiah &amp; contoh).</li>
+        <li><strong>Hafalan Al-Qur'an:</strong> Pelacak target hafalan dengan daftar ayat bertumpuk, urutan <em>drag-and-drop</em>, statistik capaian 2 warna, pengingat harian, dan fitur berbagi kartu pencapaian.</li>
+        <li><strong>Ibadah Harian &amp; Dzikir Pagi/Petang:</strong> Checklist sholat wajib, sholat sunnah (Dhuha &amp; Tahajud), bacaan Dzikir Pagi &amp; Petang lengkap dengan penghitung tasbih, hitung mundur waktu sholat di beranda, serta pengingat otomatis berbasis waktu sholat astronomis GPS.</li>
+        <li><strong>Kalender Hijriyah, Agenda &amp; Alarm Real-Time:</strong> Kalender Hijriyah dengan rekaman ibadah harian, agenda manual &amp; undangan real-time via Firebase dengan alarm pengingat, serta sinkronisasi ke Google Calendar perangkat.</li>
+        <li><strong>5 Tema Warna &amp; Mode Gelap:</strong> Pilihan 5 palet warna terkurasi (Sky, Emerald, Amber, Teal, Indigo) untuk Mode Terang dan Mode Gelap.</li>
         <li><strong>Arah Kiblat Presisi:</strong> Kompas 50 Hz dengan kompensasi kemiringan, koordinat GPS presisi, serta deteksi alamat (Kecamatan, Kabupaten/Kota, Provinsi, Negara).</li>
         <li><strong>Cadangan Akun Google:</strong> Pencadangan dan pemulihan data hafalan, bookmark, ibadah, agenda, dan pengaturan ke akun Google pengguna.</li>
       </ul>
@@ -228,8 +231,12 @@
         </li>
       </ul>
 
-      <h3>Aset &amp; Pustaka Sumber Terbuka (CC0 / Apache 2.0)</h3>
+      <h3>Aset, Font &amp; Pustaka Sumber Terbuka (CC0 / SIL OFL 1.1 / Apache 2.0)</h3>
       <ul>
+        <li>
+          <strong>Font Mushaf Arab (Amiri Quran, Scheherazade New, Noto Naskh Arabic):</strong>
+          Berlisensi <a href="https://openfontlicense.org/" target="_blank" rel="noopener">SIL Open Font License 1.1 (OFL 1.1)</a> melalui Google Fonts.
+        </li>
         <li>
           <strong>Ikon UI &amp; Ilustrasi Aplikasi (Cc0Icons, Banner Sapaan, Kartu Pencapaian):</strong>
           Berlisensi CC0 1.0 Universal (Public Domain) — karya vektor geometris orisinal.
